@@ -1,0 +1,38 @@
+/* ==========================================================================
+   Theme: Dark Rose / Wine Pink (từ char-template-dark-rose.html)
+   Thay đổi các biến bên dưới để chỉnh bảng màu & độ bo góc cho toàn trang.
+   ========================================================================== */
+
+:root {
+  --bg: #ead6dd;
+  --box: #fbf4f6;
+  --ink: #381220;
+  --border: #4a1829;
+  --muted: #7d5060;
+  --accent: #8c2747;
+  --accent-hover: #6e1b36;
+  --accent-soft: #ebd0da;
+  --glow: rgba(140, 39, 71, 0.2);
+  --glow-fade: rgba(140, 39, 71, 0);
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 4px 4px 0 var(--border);
+  --shadow-hover: 6px 6px 0 var(--border);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #180b10;
+    --box: #26121a;
+    --ink: #f7e7ed;
+    --border: #8c425b;
+    --muted: #c295a5;
+    --accent: #b84066;
+    --accent-hover: #d1547b;
+    --accent-soft: #431d2c;
+    --glow: rgba(184, 64, 102, 0.28);
+    --glow-fade: rgba(184, 64, 102, 0);
+    --shadow: 4px 4px 0 #0a0407;
+    --shadow-hover: 6px 6px 0 #0a0407, 0 0 18px var(--glow);
+  }
+}

@@ -1,0 +1,38 @@
+/* ==========================================================================
+   Theme: Lavender (từ char-template.html)
+   Thay đổi các biến bên dưới để chỉnh bảng màu & độ bo góc cho toàn trang.
+   ========================================================================== */
+
+:root {
+  --bg: #e9e6f2;
+  --box: #fbfaff;
+  --ink: #2b2140;
+  --border: #2b2140;
+  --muted: #6f6785;
+  --accent: #c2547a;
+  --accent-hover: #a63f63;
+  --accent-soft: #f3d9e3;
+  --glow: rgba(194, 84, 122, 0.22);
+  --glow-fade: rgba(194, 84, 122, 0);
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 4px 4px 0 var(--border);
+  --shadow-hover: 6px 6px 0 var(--border);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1626;
+    --box: #272033;
+    --ink: #efe9fb;
+    --border: #efe9fb;
+    --muted: #a79dc0;
+    --accent: #e57fa4;
+    --accent-hover: #f09bb9;
+    --accent-soft: #46304f;
+    --glow: rgba(229, 127, 164, 0.28);
+    --glow-fade: rgba(229, 127, 164, 0);
+    --shadow: 4px 4px 0 #000;
+    --shadow-hover: 6px 6px 0 #000, 0 0 18px var(--glow);
+  }
+}
