@@ -16,7 +16,7 @@ Kho lưu trữ **Character Definition** nhiều nhân vật dùng chung CSS/JS t
 ├── chars/
 │   ├── _template/
 │   │   └── index.html           # File mẫu sạch có comment hướng dẫn để nhân bản nhanh
-│   └── sample-char/
+│   └── marcus-rousseau/
 │       ├── index.html           # Trang nhân vật độc lập
 │       └── images/cover.svg     # Ảnh minh họa
 └── README.md
@@ -49,7 +49,7 @@ https://<username>.github.io/<ten-repo>/chars/<ten-nhan-vat>/
 ```
 
 Ví dụ với repo hiện tại:
-- `https://cleelwyn-beep.github.io/char-definitions/chars/sample-char/`
+- `https://cleelwyn-beep.github.io/char-definitions/chars/marcus-rousseau/`
 - Khi tạo thêm `chars/ten-bot-moi/index.html`, link riêng sẽ là: `https://cleelwyn-beep.github.io/char-definitions/chars/ten-bot-moi/`
 
 ## Tạo thêm theme mới
