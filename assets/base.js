@@ -3,7 +3,6 @@
    1. Smooth expand/collapse for <details class="box">
    2. Opening scene switcher (#openings)
    3. Music bar player (#player)
-   4. Auto character count badge on index page ([data-char-count])
    ========================================================================== */
 
 (function () {
@@ -11,7 +10,6 @@
     initSmoothDetails();
     initOpeningSwitcher();
     initMusicPlayer();
-    initDirectoryCount();
   }
 
   // ----- 1. Smooth expand/collapse for <details> boxes -----
@@ -176,14 +174,6 @@
         }
       }
     });
-  }
-
-  // ----- 4. Auto character counter on directory page -----
-  function initDirectoryCount() {
-    var badge = document.querySelector('[data-char-count]');
-    if (!badge) return;
-    var total = document.querySelectorAll('.char-grid .char-card').length;
-    badge.textContent = total + (total === 1 ? ' Character' : ' Characters');
   }
 
   if (document.readyState === 'loading') {
