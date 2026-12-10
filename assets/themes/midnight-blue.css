@@ -1,0 +1,41 @@
+/* ==========================================================================
+   Theme: Midnight Blue (Xanh đêm / Băng lạnh)
+   Light Mode: sương lam nhạt + xanh lam thép lạnh.
+   Dark Mode: xanh đen sâu + xanh băng sáng nổi bật.
+   ========================================================================== */
+
+:root {
+  --bg: #dde6f0;
+  --box: #f7fafd;
+  --ink: #112238;
+  --border: #1e3756;
+  --muted: #506680;
+  --accent: #246394;
+  --accent-hover: #194d76;
+  --accent-ink: #ffffff;
+  --accent-soft: #d7e8f7;
+  --glow: rgba(36, 99, 148, 0.22);
+  --glow-fade: rgba(36, 99, 148, 0);
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 4px 4px 0 var(--border);
+  --shadow-hover: 6px 6px 0 var(--border);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b121e;
+    --box: #131f33;
+    --ink: #e8f2fc;
+    --border: #4d78a6;
+    --muted: #93afc9;
+    --accent: #7ec8f8;
+    --accent-hover: #a1d8fb;
+    --accent-ink: #0b1829;
+    --accent-soft: #1d3352;
+    --glow: rgba(126, 200, 248, 0.28);
+    --glow-fade: rgba(126, 200, 248, 0);
+    --shadow: 4px 4px 0 #04070d;
+    --shadow-hover: 6px 6px 0 #04070d, 0 0 18px var(--glow);
+  }
+}

@@ -1,0 +1,41 @@
+/* ==========================================================================
+   Theme: Sage Forest (Xanh rêu / Vintage)
+   Light Mode: nền giấy ngà ấm + xanh xô thơm cổ điển.
+   Dark Mode: rêu trầm dịu mắt + xanh lá xô thơm sáng nhẹ.
+   ========================================================================== */
+
+:root {
+  --bg: #e6e8df;
+  --box: #faf8f1;
+  --ink: #222e24;
+  --border: #344738;
+  --muted: #5a6b5d;
+  --accent: #4c7054;
+  --accent-hover: #3a5941;
+  --accent-ink: #ffffff;
+  --accent-soft: #dce6db;
+  --glow: rgba(76, 112, 84, 0.22);
+  --glow-fade: rgba(76, 112, 84, 0);
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 4px 4px 0 var(--border);
+  --shadow-hover: 6px 6px 0 var(--border);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111813;
+    --box: #1b251e;
+    --ink: #eef2e9;
+    --border: #638068;
+    --muted: #a3b5a4;
+    --accent: #9bc19f;
+    --accent-hover: #b4d4b7;
+    --accent-ink: #142117;
+    --accent-soft: #29392d;
+    --glow: rgba(155, 193, 159, 0.26);
+    --glow-fade: rgba(155, 193, 159, 0);
+    --shadow: 4px 4px 0 #070a08;
+    --shadow-hover: 6px 6px 0 #070a08, 0 0 18px var(--glow);
+  }
+}

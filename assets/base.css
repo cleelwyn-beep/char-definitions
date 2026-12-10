@@ -122,7 +122,7 @@ h1 {
   border-radius: 50%;
   border: 2px solid var(--border);
   background: var(--accent);
-  color: #fff;
+  color: var(--accent-ink, #fff);
   cursor: pointer;
   display: grid;
   place-items: center;
@@ -350,7 +350,7 @@ details[open] .opening.show > :nth-child(n+4) { animation-delay: 0.28s; }
 
 .nav button:hover {
   background: var(--accent);
-  color: #fff;
+  color: var(--accent-ink, #fff);
 }
 
 .nav button:active {
@@ -400,7 +400,7 @@ details[open] .opening.show > :nth-child(n+4) { animation-delay: 0.28s; }
 
 .links a:hover {
   background: var(--accent);
-  color: #fff;
+  color: var(--accent-ink, #fff);
   transform: translateX(4px);
 }
 

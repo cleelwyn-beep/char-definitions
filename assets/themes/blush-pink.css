@@ -1,0 +1,41 @@
+/* ==========================================================================
+   Theme: Blush Pink (Hồng phấn dịu nhẹ)
+   Light Mode: nền kem ấm + hồng đất thanh lịch.
+   Dark Mode: nền tối dịu + hồng phấn pastel (#F4CED0).
+   ========================================================================== */
+
+:root {
+  --bg: #f6ebe9;
+  --box: #fffaf9;
+  --ink: #3a2329;
+  --border: #59363f;
+  --muted: #7a5861;
+  --accent: #a64f62;
+  --accent-hover: #8c3d4f;
+  --accent-ink: #ffffff;
+  --accent-soft: #f5dfe2;
+  --glow: rgba(166, 79, 98, 0.22);
+  --glow-fade: rgba(166, 79, 98, 0);
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 4px 4px 0 var(--border);
+  --shadow-hover: 6px 6px 0 var(--border);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b1418;
+    --box: #261d22;
+    --ink: #f9eff0;
+    --border: #9a747d;
+    --muted: #c8adb3;
+    --accent: #f4ced0;
+    --accent-hover: #fae0e2;
+    --accent-ink: #2b1820;
+    --accent-soft: #3d2c33;
+    --glow: rgba(244, 206, 208, 0.26);
+    --glow-fade: rgba(244, 206, 208, 0);
+    --shadow: 4px 4px 0 #0c080a;
+    --shadow-hover: 6px 6px 0 #0c080a, 0 0 18px var(--glow);
+  }
+}
